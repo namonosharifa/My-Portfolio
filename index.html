@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Namono Sharifa — Portfolio</title>
+	<meta name="description" content="Portfolio of Namono Sharifa — Web Developer, Software Engineer, Web Designer, Financial Analyst, and Community Enthusiast." />
+	<meta name="theme-color" content="#1a1a1a" />
+	<meta property="og:title" content="Namono Sharifa — Portfolio" />
+	<meta property="og:description" content="Web Development • Software Engineering • UI/UX • Financial Analysis" />
+	<meta property="og:type" content="website" />
+	<meta property="og:image" content="assets/profile.jpg" />
+	<link rel="icon" href="assets/logo.png" />
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark">
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<header class="site-header" role="banner">
+		<nav class="nav" aria-label="Primary">
+			<a href="#hero" class="brand" aria-label="Go to hero">Namono Sharifa</a>
+
+			<button id="navToggle" class="btn icon" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">☰</button>
+
+			<ul id="navMenu" class="nav-menu">
+				<li><a href="#about">About</a></li>
+				<li><a href="#skills">Skills</a></li>
+				<li><a href="#experience">Experience</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#services">Services</a></li>
+				<li><a href="#testimonials">Testimonials</a></li>
+				<li><a href="#contact">Contact</a></li>
+
+				<li class="push" aria-hidden="true"></li>
+				<li class="toggle-item">
+					<button id="themeToggle" class="btn icon" aria-label="Toggle dark or light theme" title="Toggle theme">🌗</button>
+				</li>
+			</ul>
+		</nav>
+	</header>
+
+	<main id="main">
+		<section id="hero" class="section hero" aria-label="Hero">
+			<div class="hero__media">
+				<div class="avatar-wrap" aria-hidden="true">
+					<img src="Sharifa.jpg" alt="Portrait of Namono Sharifa" class="avatar" width="320" height="320">
+				</div>
+			</div>
+			<div class="hero__content">
+				<h1 class="gradient-text" aria-label="Namono Sharifa">
+					<span class="name">Namono Sharifa</span>
+				</h1>
+				<p class="typing" aria-live="polite">
+					<span id="typing"></span>
+				</p>
+				<p class="tagline">I design and build fast, accessible, and impactful digital products that turn complex ideas into elegant user experiences.</p>
+				<div class="cta">
+					<a class="btn primary" href="assets/Namono-Sharifa-CV.pdf" download>Download CV</a>
+					<a class="btn" href="#contact">Contact Me</a>
+				</div>
+			</div>
+			<div class="scroll-indicator" aria-hidden="true">▼</div>
+		</section>
+
+		<section id="about" class="section container" aria-label="About">
+			<div class="grid two">
+				<div>
+					<h2>About</h2>
+					<p>
+						I’m a multidisciplinary developer and analyst who blends software engineering, web design, and financial analysis to create data‑driven products.
+						From prototyping delightful interfaces to architecting robust backends, my work is guided by clarity, empathy, and measurable impact.
+					</p>
+					<p>
+						Mission: build secure, performant tools that make technology welcoming and useful for everyone. Vision: a tech ecosystem where great ideas are accessible through excellent design and engineering.
+					</p>
+					<ul class="bullets">
+						<li>What drives me: thoughtful UI, reliable systems, and community collaboration</li>
+						<li>Values: accessibility, craftsmanship, and continuous learning</li>
+					</ul>
+				</div>
+				<figure class="about-figure">
+					<img src="assets/profile.jpg" alt="Namono collaborating on a design and code review" loading="lazy">
+				</figure>
+			</div>
+		</section>
+
+		<section id="skills" class="section container" aria-label="Skills">
+			<h2>Skills</h2>
+			<div class="grid two">
+				<div>
+					<h3>Technical</h3>
+					<ul class="skills" id="skillBars">
+						<li><span>HTML</span><div class="bar" data-value="95"><span>95%</span></div></li>
+						<li><span>CSS</span><div class="bar" data-value="90"><span>90%</span></div></li>
+						<li><span>JavaScript</span><div class="bar" data-value="85"><span>85%</span></div></li>
+						<li><span>Node.js</span><div class="bar" data-value="75"><span>75%</span></div></li>
+						<li><span>Figma</span><div class="bar" data-value="90"><span>90%</span></div></li>
+						<li><span>Postman</span><div class="bar" data-value="70"><span>70%</span></div></li>
+						<li><span>MongoDB</span><div class="bar" data-value="60"><span>60%</span></div></li>
+						<li><span>Git</span><div class="bar" data-value="95"><span>95%</span></div></li>
+						<li><span>GitHub</span><div class="bar" data-value="95"><span>95%</span></div></li>
+					</ul>
+				</div>
+				<div>
+					<h3>Additional</h3>
+					<ul class="pill-list" role="list">
+						<li title="Financial Analysis">📊 Financial Analysis tools</li>
+						<li title="Leadership">🧭 Leadership</li>
+						<li title="Communication">💬 Communication</li>
+						<li title="Problem Solving">🧩 Problem‑solving</li>
+						<li title="Design Tools">🎨 Design tools</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section id="experience" class="section container" aria-label="Experience and Education">
+			<h2>Experience</h2>
+			<ol class="timeline" id="timeline">
+				<li>
+					<div class="time">2024 — Present</div>
+					<div class="card">
+						<h3>Full‑stack Developer • Freelance</h3>
+						<p>Designed and built responsive web apps with Node.js and MongoDB. Improved Lighthouse performance to 95+ and implemented CI with GitHub Actions.</p>
+						<ul class="tags"><li>Node.js</li><li>MongoDB</li><li>GitHub</li><li>Figma</li></ul>
+					</div>
+				</li>
+				<li>
+					<div class="time">2023 — 2024</div>
+					<div class="card">
+						<h3>Front‑end Intern • Creative Studio</h3>
+						<p>Built component libraries, improved accessibility, and collaborated with designers using Figma and Postman for API tests.</p>
+						<ul class="tags"><li>HTML</li><li>CSS</li><li>A11y</li><li>Postman</li></ul>
+					</div>
+				</li>
+				<li>
+					<div class="time">2022 — 2023</div>
+					<div class="card">
+						<h3>Financial Analyst • FinTech Co.</h3>
+						<p>Analyzed product KPIs, built dashboards, and partnered with engineering to ship data‑informed features.</p>
+						<ul class="tags"><li>SQL</li><li>Dashboards</li><li>Stakeholder comms</li></ul>
+					</div>
+				</li>
+			</ol>
+
+			<h2>Education</h2>
+			<ul class="edu">
+				<li>
+					<strong>BSc, Software Engineering</strong> — Makerere University
+					<ul class="bullets compact">
+						<li>Relevant coursework: Data Structures, DB Systems, HCI</li>
+						<li>Achievement: Dean’s list</li>
+					</ul>
+				</li>
+				<li><strong>Certifications</strong>: MongoDB University, Google UX Design</li>
+			</ul>
+		</section>
+
+		<section id="projects" class="section container" aria-label="Projects">
+			<div class="header-row">
+				<h2>Projects</h2>
+				<div class="filters">
+					<input id="projectSearch" type="search" placeholder="Search projects" aria-label="Search projects" />
+					<select id="categoryFilter" aria-label="Filter by category">
+						<option value="all">All</option>
+						<option>Web Development</option>
+						<option>Financial Analysis</option>
+						<option>Design</option>
+						<option>Full‑stack</option>
+					</select>
+				</div>
+			</div>
+
+			<div class="grid cards" id="projectGrid">
+				<article class="card project" data-category="Full‑stack" data-tech="node mongodb js">
+					<img src="assets/project1.jpg" alt="Screenshot of project 1" loading="lazy">
+					<div class="card-body">
+						<h3>InsightHub</h3>
+						<p>Analytics dashboard with role‑based access and real‑time charts.</p>
+						<ul class="badges"><li>Node</li><li>MongoDB</li><li>Chart.js</li></ul>
+						<div class="links">
+							<a href="#" data-modal="project1" class="btn small">Details</a>
+							<a href="#" class="btn small">Live</a>
+							<a href="#" class="btn small">GitHub</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="card project" data-category="Web Development" data-tech="html css js">
+					<img src="assets/project2.jpg" alt="Screenshot of project 2" loading="lazy">
+					<div class="card-body">
+						<h3>Portfolio v2</h3>
+						<p>Lightning‑fast static site with SEO and a11y best practices.</p>
+						<ul class="badges"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+						<div class="links">
+							<a href="#" data-modal="project2" class="btn small">Details</a>
+							<a href="#" class="btn small">Live</a>
+							<a href="#" class="btn small">GitHub</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="card project" data-category="Design" data-tech="figma">
+					<img src="assets/project3.jpg" alt="Screenshot of project 3" loading="lazy">
+					<div class="card-body">
+						<h3>Commerce UI Kit</h3>
+						<p>Reusable, accessible component library for e‑commerce.</p>
+						<ul class="badges"><li>Figma</li><li>A11y</li></ul>
+						<div class="links">
+							<a href="#" data-modal="project3" class="btn small">Details</a>
+							<a href="#" class="btn small">Live</a>
+							<a href="#" class="btn small">GitHub</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="card project" data-category="Financial Analysis" data-tech="analysis sql">
+					<img src="assets/project4.jpg" alt="Screenshot of project 4" loading="lazy">
+					<div class="card-body">
+						<h3>Revenue Radar</h3>
+						<p>Financial model with scenario analysis and KPI tracking.</p>
+						<ul class="badges"><li>SQL</li><li>Dashboards</li></ul>
+						<div class="links">
+							<a href="#" data-modal="project4" class="btn small">Details</a>
+							<a href="#" class="btn small">Live</a>
+							<a href="#" class="btn small">GitHub</a>
+						</div>
+					</div>
+				</article>
+			</div>
+
+			<div id="projectModals" class="modals" aria-hidden="true"></div>
+		</section>
+
+		<section id="services" class="section container" aria-label="Services">
+			<h2>Services</h2>
+			<div class="grid four">
+				<article class="service">
+					<h3>Web Development</h3>
+					<p>High‑performance, responsive, and accessible frontends and APIs.</p>
+				</article>
+				<article class="service">
+					<h3>Software Engineering</h3>
+					<p>Scalable architectures, testing, CI/CD, and DevOps best practices.</p>
+				</article>
+				<article class="service">
+					<h3>UI/UX Design</h3>
+					<p>Design systems, prototyping, and usability testing.</p>
+				</article>
+				<article class="service">
+					<h3>Financial Analysis</h3>
+					<p>Data modeling, dashboards, and decision support.</p>
+				</article>
+			</div>
+			<div class="cta center">
+				<a class="btn primary" href="#contact">Book a consultation</a>
+			</div>
+		</section>
+
+		<section id="testimonials" class="section container" aria-label="Testimonials">
+			<h2>Testimonials</h2>
+			<div class="carousel" role="region" aria-roledescription="carousel" aria-label="Client testimonials">
+				<div class="carousel-track">
+					<figure class="quote">
+						<blockquote>“Namono delivered a beautiful product on time with excellent communication.”</blockquote>
+						<figcaption>— Product Manager, SaaS</figcaption>
+					</figure>
+					<figure class="quote">
+						<blockquote>“Great engineering instincts and attention to accessibility.”</blockquote>
+						<figcaption>— Lead Engineer</figcaption>
+					</figure>
+					<figure class="quote">
+						<blockquote>“Clear, data‑driven insights that improved revenue forecasting.”</blockquote>
+						<figcaption>— Finance Director</figcaption>
+					</figure>
+				</div>
+				<div class="carousel-nav" aria-hidden="true">
+					<button class="btn small" data-dir="prev" aria-label="Previous">‹</button>
+					<button class="btn small" data-dir="next" aria-label="Next">›</button>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="section container" aria-label="Contact">
+			<h2>Contact</h2>
+			<div class="grid two">
+				<form id="contactForm" novalidate>
+					<label>Full name<input type="text" name="name" required autocomplete="name"></label>
+					<label>Email<input type="email" name="email" required autocomplete="email"></label>
+					<label>Message<textarea name="message" rows="5" required minlength="10"></textarea></label>
+
+					<div class="form-actions">
+						<button type="submit" class="btn primary">Send Message</button>
+						<p id="formStatus" role="status" aria-live="polite"></p>
+					</div>
+
+					<label class="consent">
+						<input type="checkbox" name="consent" required>
+						I consent to being contacted
+					</label>
+				</form>
+
+				<div class="contact-info">
+					<ul class="bullets">
+						<li>Email: <a href="mailto:hello@namono.dev">hello@namono.dev</a></li>
+						<li>Phone: <a href="tel:+256700000000">+256 700 000 000</a></li>
+						<li>Location: Kampala, Uganda</li>
+					</ul>
+					<ul class="social">
+						<li><a href="#" aria-label="GitHub">GitHub</a></li>
+						<li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+						<li><a href="#" aria-label="Twitter/X">Twitter</a></li>
+					</ul>
+					<p class="availability">Typically replies within 24 hours</p>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<p>© <span id="year"></span> Namono Sharifa. All rights reserved.</p>
+	</footer>
+
+	<script src="script.js" defer></script>
+</body>
+</html>
